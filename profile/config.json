@@ -1,0 +1,170 @@
+{
+  "username": "abhayraj2705",
+  "headerName": "ABHAYRAJ",
+  "fullName": "Abhayraj B",
+  "role": "Full stack developer building GenAI apps in TypeScript",
+  "location": "Pune, India",
+  "avatar": "profile/avatar.jpg",
+  "about": [
+    {
+      "message": "build: HintGuard, an LLM hint assistant that never leaks CTF flags",
+      "date": "today"
+    },
+    {
+      "message": "learn: DSA in C++ for campus placements",
+      "date": "this week"
+    },
+    {
+      "message": "ship: Bhol Khata, a voice ledger for shopkeepers in Hinglish",
+      "date": "this month"
+    },
+    {
+      "message": "ship: CTF platform at HackoSquad, live with active users",
+      "date": "2026"
+    },
+    {
+      "message": "init: B.Tech Computer Science at MIT ADT University",
+      "date": "2023"
+    }
+  ],
+  "stack": [
+    {
+      "name": "TypeScript",
+      "icon": "siTypescript"
+    },
+    {
+      "name": "JavaScript",
+      "icon": "siJavascript"
+    },
+    {
+      "name": "React",
+      "icon": "siReact"
+    },
+    {
+      "name": "Next.js",
+      "icon": "siNextdotjs"
+    },
+    {
+      "name": "Node.js",
+      "icon": "siNodedotjs"
+    },
+    {
+      "name": "Express",
+      "icon": "siExpress"
+    },
+    {
+      "name": "MongoDB",
+      "icon": "siMongodb"
+    },
+    {
+      "name": "Supabase",
+      "icon": "siSupabase"
+    },
+    {
+      "name": "Tailwind",
+      "icon": "siTailwindcss"
+    },
+    {
+      "name": "Redux",
+      "icon": "siRedux"
+    },
+    {
+      "name": "React Native",
+      "icon": "siReact"
+    },
+    {
+      "name": "Firebase",
+      "icon": "siFirebase"
+    },
+    {
+      "name": "Docker",
+      "icon": "siDocker"
+    },
+    {
+      "name": "LangChain",
+      "icon": "siLangchain"
+    },
+    {
+      "name": "C++",
+      "icon": "siCplusplus"
+    },
+    {
+      "name": "Git",
+      "icon": "siGit"
+    }
+  ],
+  "projects": [
+    {
+      "name": "IDEA",
+      "repo": "abhayraj2705/IDEA",
+      "link": "https://github.com/abhayraj2705/IDEA",
+      "description": "Multi-model AI platform that puts GPT-4, Gemini and Claude in one workspace.",
+      "language": "TypeScript",
+      "tags": [
+        "GenAI",
+        "LLM",
+        "WebSockets"
+      ]
+    },
+    {
+      "name": "Bhol Khata",
+      "repo": "abhayraj2705/Bhol_khata",
+      "link": "https://github.com/abhayraj2705/Bhol_khata",
+      "description": "Voice agent that logs udhaar entries spoken in Hindi or Hinglish.",
+      "language": "TypeScript",
+      "tags": [
+        "voice AI",
+        "agent"
+      ]
+    },
+    {
+      "name": "NutriAuto",
+      "repo": "abhayraj2705/nutriauto",
+      "link": "https://github.com/abhayraj2705/nutriauto",
+      "description": "AI meal recommendation and auto-ordering app on the MERN stack.",
+      "language": "JavaScript",
+      "tags": [
+        "MERN",
+        "AI"
+      ]
+    },
+    {
+      "name": "Event Booking",
+      "repo": "abhayraj2705/incubyte-event-booking-kata",
+      "link": "https://github.com/abhayraj2705/incubyte-event-booking-kata",
+      "description": "Event ticket booking system built test-first with MERN and Tailwind.",
+      "language": "TypeScript",
+      "tags": [
+        "TDD",
+        "MERN"
+      ]
+    }
+  ],
+  "links": [
+    {
+      "name": "X",
+      "icon": "siX",
+      "url": "https://x.com/Abhayra84385491"
+    },
+    {
+      "name": "GitHub",
+      "icon": "siGithub",
+      "url": "https://github.com/abhayraj2705"
+    },
+    {
+      "name": "LinkedIn",
+      "icon": "linkedin",
+      "url": "https://www.linkedin.com/in/abhayraj-b-474890293/"
+    },
+    {
+      "name": "Email",
+      "icon": "mail",
+      "url": "mailto:abhayraj27052005@gmail.com"
+    }
+  ],
+  "avatarCrop": {
+    "left": 0.2,
+    "top": 0.04,
+    "size": 0.6
+  }
+}
