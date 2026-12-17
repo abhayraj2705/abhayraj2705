@@ -21,7 +21,7 @@
 <text x="598" y="49" font-size="13" fill="#7A5E5A" text-anchor="end" class="f" style="animation-delay:0.3s">abhayraj2705/Bhol_khata</text>
 <text x="32" y="98" font-size="18" fill="#1E0B0C" class="f" style="animation-delay:0.4s">Voice agent that logs udhaar entries spoken in</text>
 <text x="32" y="126" font-size="18" fill="#1E0B0C" class="f" style="animation-delay:0.55s">Hindi or Hinglish.</text>
-<rect x="32" y="173" width="14" height="14" rx="3" fill="#E1141A" class="p" style="animation-delay:0.8s"/>
+<rect x="32" y="173" width="14" height="14" rx="3" fill="#3178c6" class="p" style="animation-delay:0.8s"/>
 <text x="54" y="186" font-size="15" fill="#7A5E5A" class="f" style="animation-delay:0.8s">TypeScript</text>
 <g class="p" style="animation-delay:1s"><rect x="166" y="167" width="87.2" height="27" rx="6" fill="#F1E2DD" stroke="#EAD3CC"/>
 <text x="176" y="186" font-size="14" fill="#1E0B0C">voice AI</text>
