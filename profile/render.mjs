@@ -513,7 +513,7 @@ function streak(t, data) {
   // side panel
   const px = 880;
   c.add(`<rect x="${px - 30}" y="70" width="1" height="${320 - 100}" fill="${t.border}"/>`);
-  const range = (a, b) => (a ? `${fmtDate(a)} - ${fmtDate(b, true)}` : 'no streak yet');
+  const range = (a, b) => (a ? `${fmtDate(a, a.slice(0, 4) !== b.slice(0, 4))} - ${fmtDate(b, true)}` : 'no streak yet');
   const rows = [
     ['contributions, last year', fmtNum(data.totalContributions), st.first ? range(st.first, st.last) : ''],
     ['current streak', `${st.current.len} day${st.current.len === 1 ? '' : 's'}`, range(st.current.start, st.current.end)],
