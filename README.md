@@ -7,9 +7,9 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stack-dark.svg"><img src="profile/cards/stack-light.svg" width="100%" alt="Tech stack: TypeScript, JavaScript, React, Next.js, Node.js, Express, MongoDB, Supabase, Tailwind, Redux, React Native, Firebase, Docker, LangChain, C++, Git."></picture>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img src="profile/cards/stats-light.svg" width="49%" alt="GitHub stats: 460 commits last year, 27 PRs all time, 0 issues all time, 1 stars earned, 44 repos public."></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img src="profile/cards/languages-light.svg" width="49%" alt="Languages by code size: TypeScript 80%, JavaScript 13%, CSS 3%, Python 2%, HTML 1%, Other 1%."></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img src="profile/cards/stats-light.svg" width="49%" alt="GitHub stats: 488 commits last year, 27 PRs all time, 0 issues all time, 1 stars earned, 45 repos public."></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img src="profile/cards/languages-light.svg" width="49%" alt="Languages by code size: TypeScript 80%, JavaScript 13%, CSS 3%, Python 2%, HTML 1%, Other 1%."></picture>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img src="profile/cards/streak-light.svg" width="100%" alt="Contribution graph: 499 contributions in the last year. Current streak 0 days, longest streak 12 days."></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img src="profile/cards/streak-light.svg" width="100%" alt="Contribution graph: 528 contributions in the last year. Current streak 2 days, longest streak 12 days."></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/projects-dark.svg"><img src="profile/cards/projects-light.svg" width="100%" alt="Projects"></picture>
 
