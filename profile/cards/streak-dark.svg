@@ -400,6 +400,7 @@
 <rect x="820" y="126" width="12" height="12" rx="2.5" fill="#FF5A5E" class="p" style="animation-delay:1.56s"/>
 <rect x="820" y="141" width="12" height="12" rx="2.5" fill="#24100F" class="p" style="animation-delay:1.56s"/>
 <rect x="820" y="156" width="12" height="12" rx="2.5" fill="#24100F" class="p" style="animation-delay:1.56s"/>
+<rect x="820" y="171" width="12" height="12" rx="2.5" fill="#24100F" class="p" style="animation-delay:1.56s"/>
 <rect x="68.5" y="94.5" width="15" height="15" rx="3" fill="#FF5A5E" class="l" style="animation-delay:1.9s" stroke="#140A0B" stroke-width="1"/>
 <rect x="68.5" y="109.5" width="15" height="15" rx="3" fill="#FF5A5E" class="l" style="animation-delay:2.02s" stroke="#140A0B" stroke-width="1"/>
 <rect x="68.5" y="124.5" width="15" height="15" rx="3" fill="#FF5A5E" class="l" style="animation-delay:2.14s" stroke="#140A0B" stroke-width="1"/>
@@ -424,7 +425,7 @@
 <rect x="850" y="70" width="1" height="220" fill="#2E1A1C"/>
 <text x="880" y="100" font-size="32" font-weight="700" fill="#FBF3EC" class="f" style="animation-delay:0.6s">528</text>
 <text x="880" y="124" font-size="16" fill="#FBF3EC" class="f" style="animation-delay:0.6s">contributions, last year</text>
-<text x="880" y="144" font-size="14" fill="#A98F8B" class="f" style="animation-delay:0.6s">Dec 21, 2025 - Dec 24, 2026</text>
+<text x="880" y="144" font-size="14" fill="#A98F8B" class="f" style="animation-delay:0.6s">Dec 21, 2025 - Dec 25, 2026</text>
 <text x="880" y="172" font-size="32" font-weight="700" fill="#FBF3EC" class="f" style="animation-delay:1s">0 days</text>
 <text x="880" y="196" font-size="16" fill="#FBF3EC" class="f" style="animation-delay:1s">current streak</text>
 <text x="880" y="216" font-size="14" fill="#A98F8B" class="f" style="animation-delay:1s">no streak yet</text>
